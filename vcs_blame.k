@@ -1,7 +1,7 @@
 namespace vcs_blame;
 
 import std;
-import .internal.core;
+import .internal.vcs_blame_core;
 
 struct BlameReport {
     ok:               bool = false,
@@ -31,7 +31,7 @@ fn blame_range(line_commits: const i64[:], start_line: i64, end_line: i64) -> Bl
         ok:               true,
         rc:               0,
         line_count:       e - s,
-        distinct_commits: core::count_distinct(line_commits, s, e),
+        distinct_commits: vcs_blame_core::count_distinct(line_commits, s, e),
         latest_commit:    mx,
     };
 }

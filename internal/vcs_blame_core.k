@@ -1,4 +1,4 @@
-namespace core;
+namespace vcs_blame_core;
 
 import std;
 
