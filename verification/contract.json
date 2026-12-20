@@ -1,0 +1,8 @@
+{
+  "scope": "源码逐行归属区间提取器，校验 1-based 起止行范围并统计区间内涉及的不同提交数与最近提交 ID。",
+  "domain": "行归属数组与起止行号组合共 32 组逐行归属查询。",
+  "mutant": [
+    "    if start_line < 1 || end_line < start_line || end_line > line_commits.len {",
+    "    if start_line < 1 || end_line > line_commits.len {"
+  ]
+}
