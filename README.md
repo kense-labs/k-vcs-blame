@@ -1,6 +1,6 @@
 # k-vcs-blame
 
-K0928 · 逐行归属 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0928 · 逐行归属 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码逐行归属区间提取器，校验 1-based 起止行范围并统计区间内涉及的不同提交数与最近提交 ID。
 
@@ -11,7 +11,7 @@ K0928 · 逐行归属 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_blame;`：
 
 ```sh
-k add kense-labs/k-vcs-blame --version "^0.1.0"
+k add kense-labs/k-vcs-blame --version "^0.1.1"
 k lock
 k audit
 ```
