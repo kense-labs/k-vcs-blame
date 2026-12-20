@@ -1,6 +1,6 @@
 package {
     name = "vcs_blame"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0928 K 逐行归属 (开发与运维 / 版本控制)"

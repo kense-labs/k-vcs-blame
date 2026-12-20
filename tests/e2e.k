@@ -9,5 +9,6 @@ fn main() {
     let bad = vcs_blame::blame_range(lc[..], 3, 2);
     assert(!bad.ok && bad.rc == 1);
     assert(vcs_blame::blame_diagnostic(bad.rc) == "invalid_blame_line_range");
+    assert(vcs_blame::blame_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
