@@ -11,13 +11,13 @@ struct BlameReport {
     latest_commit:    i64  = 0,
 }
 
-fn blame_diagnostic(rc: i64) -> const u8[:] {
+inline fn blame_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_blame_line_range"; }
     return "unknown_error";
 }
 
-fn blame_range(line_commits: const i64[:], start_line: i64, end_line: i64) -> BlameReport {
+inline fn blame_range(line_commits: const i64[:], start_line: i64, end_line: i64) -> BlameReport {
     if start_line < 1 || end_line < start_line || end_line > line_commits.len {
         return BlameReport { ok: false, rc: 1, .. };
     }
